@@ -62,6 +62,11 @@ These notebooks compile a C++ extension. Download the complete `ch06_implementat
 - [A coarse space with one basis function](VO_2026_11_26/02_constant_mode.ipynb) tracks how correcting the constant mode affects the smallest eigenvalues and PCG iteration counts as the reaction coefficient decreases.
 - [Choosing blocks for higher-order finite elements](VO_2026_11_26/03_high_order_blocks.ipynb) compares mesh-entity blocks and vertex patches as the polynomial degree increases, then tests multigrid and BDDC after static condensation.
 
+## December 2, 2026 — A posteriori error estimation
+
+- [From the matrix residual to the residual error estimator](VO_2026_12_02/01_residual_estimator.ipynb) checks the variational residual identity and visualizes the element and edge contributions to the estimator.
+- [The Clément operator on a vertex patch](VO_2026_12_02/02_clement_operator.ipynb) computes patch averages and compares the resulting coefficients with nodal interpolation.
+
 The examples accompany the [lecture notes](../script/README.md). Related tasks are listed under [Exercises](../exercises/README.md).
 
 [Course overview](../index.ipynb)

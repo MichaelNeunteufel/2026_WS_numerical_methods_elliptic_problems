@@ -47,6 +47,8 @@
     "content/notebooks/VO_2026_11_26/01_patch_preconditioners.ipynb",
     "content/notebooks/VO_2026_11_26/02_constant_mode.ipynb",
     "content/notebooks/VO_2026_11_26/03_high_order_blocks.ipynb",
+    "content/notebooks/VO_2026_12_02/01_residual_estimator.ipynb",
+    "content/notebooks/VO_2026_12_02/02_clement_operator.ipynb",
     "content/notebooks/ch06_implementation/00_linear_triangle_space.ipynb",
     "content/notebooks/ch06_implementation/01_nodal_elements.ipynb",
     "content/notebooks/ch06_implementation/02_assembly.ipynb",
