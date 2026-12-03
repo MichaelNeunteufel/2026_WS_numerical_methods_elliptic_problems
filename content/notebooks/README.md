@@ -67,6 +67,13 @@ These notebooks compile a C++ extension. Download the complete `ch06_implementat
 - [From the matrix residual to the residual error estimator](VO_2026_12_02/01_residual_estimator.ipynb) checks the variational residual identity and visualizes the element and edge contributions to the estimator.
 - [The Clément operator on a vertex patch](VO_2026_12_02/02_clement_operator.ipynb) computes patch averages and compares the resulting coefficients with nodal interpolation.
 
+## December 3, 2026 — Error estimation and adaptive refinement
+
+- [Gradient recovery and Galerkin enrichment](VO_2026_12_03/01_recovery_and_enrichment.ipynb) compares ZZ recovery with the hierarchical Galerkin estimator.
+- [Goal-oriented versus primal adaptive refinement](VO_2026_12_03/02_goal_oriented_error.ipynb) compares the meshes and the error in a local average.
+- [Dörfler marking and newest-vertex bisection](VO_2026_12_03/03_marking_and_bisection.ipynb) illustrates bulk marking and the bisections needed to restore conformity.
+- [Residual-driven refinement on an L-shaped domain](VO_2026_12_03/04_adaptive_l_shape.ipynb) compares uniform and adaptive refinement near a reentrant corner.
+
 The examples accompany the [lecture notes](../script/README.md). Related tasks are listed under [Exercises](../exercises/README.md).
 
 [Course overview](../index.ipynb)
