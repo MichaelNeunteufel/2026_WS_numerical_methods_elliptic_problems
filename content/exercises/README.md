@@ -46,4 +46,13 @@ These exercises require a local NGSolve/Netgen installation with development hea
 
 Keep the repository layout when downloading: both notebooks use [teaching_utils.py](../notebooks/ch06_implementation/teaching_utils.py) from the [Chapter 6 material](../notebooks/ch06_implementation/README.md). Download or clone the repository, keep all files in `ex04/implementation_ueb4/` together, and start JupyterLab from `content/exercises/ex04/`. Run each notebook in its own fresh kernel and restart the kernel after editing C++ headers.
 
+## Exercise sheet 5
+
+[Exercise sheet 5 (PDF)](ex05/ueb5.pdf)
+
+The numerical exercises use these starter notebooks.
+
+- [Adaptive refinement at a material interface](ex05/interface_estimators.ipynb)
+- [Mass lumping for reaction–diffusion](ex05/mass_lumping.ipynb)
+
 [Course overview](../index.ipynb) · [Lecture notes](../script/README.md) · [Lecture notebooks](../notebooks/README.md)
