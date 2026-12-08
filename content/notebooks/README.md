@@ -74,6 +74,13 @@ These notebooks compile a C++ extension. Download the complete `ch06_implementat
 - [Dörfler marking and newest-vertex bisection](VO_2026_12_03/03_marking_and_bisection.ipynb) illustrates bulk marking and the bisections needed to restore conformity.
 - [Residual-driven refinement on an L-shaped domain](VO_2026_12_03/04_adaptive_l_shape.ipynb) compares uniform and adaptive refinement near a reentrant corner.
 
+## December 10, 2026 — Inexact and non-conforming Galerkin methods
+
+- [Mass lumping at a boundary layer](VO_2026_12_10/01_mass_lumping_boundary_layer.ipynb) compares consistent and lumped reaction matrices on a one-dimensional layer.
+- [Higher-order mass lumping on triangles](VO_2026_12_10/02_higher_order_mass_lumping.ipynb) examines the bubble-enriched quadratic triangle and uses its diagonal mass matrix for explicit wave propagation.
+- [Dirichlet conditions by Robin penalization](VO_2026_12_10/03_robin_penalization.ipynb) compares temperature fields on a heated square plate for Dirichlet and Robin boundary conditions.
+- [Crouzeix–Raviart elements](VO_2026_12_10/04_crouzeix_raviart.ipynb) compares the two temperature traces and shows the reconstructed heat flux with arrows and an edge comparison.
+
 The examples accompany the [lecture notes](../script/README.md). Related tasks are listed under [Exercises](../exercises/README.md).
 
 [Course overview](../index.ipynb)
