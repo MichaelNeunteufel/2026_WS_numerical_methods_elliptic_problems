@@ -60,6 +60,8 @@
     "content/notebooks/VO_2026_12_10/02_higher_order_mass_lumping.ipynb",
     "content/notebooks/VO_2026_12_10/03_robin_penalization.ipynb",
     "content/notebooks/VO_2026_12_10/04_crouzeix_raviart.ipynb",
+    "content/notebooks/VO_2026_12_17/01_fv_and_dg_in_1d.ipynb",
+    "content/notebooks/VO_2026_12_17/02_penalty_and_coercivity.ipynb",
     "content/notebooks/ch06_implementation/00_linear_triangle_space.ipynb",
     "content/notebooks/ch06_implementation/01_nodal_elements.ipynb",
     "content/notebooks/ch06_implementation/02_assembly.ipynb",

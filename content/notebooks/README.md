@@ -81,6 +81,11 @@ These notebooks compile a C++ extension. Download the complete `ch06_implementat
 - [Dirichlet conditions by Robin penalization](VO_2026_12_10/03_robin_penalization.ipynb) compares temperature fields on a heated square plate for Dirichlet and Robin boundary conditions.
 - [Crouzeix–Raviart elements](VO_2026_12_10/04_crouzeix_raviart.ipynb) compares the two temperature traces and shows the reconstructed heat flux with arrows and an edge comparison.
 
+## December 17, 2026 — Finite volumes and discontinuous Galerkin methods
+
+- [Finite volumes and SIP-DG in one dimension](VO_2026_12_17/01_fv_and_dg_in_1d.ipynb) verifies the degree-zero matrix equivalence and compares cell balance, boundary traces, and convergence for FV and higher-degree SIP-DG.
+- [Penalty and coercivity in one-dimensional SIP-DG](VO_2026_12_17/02_penalty_and_coercivity.ipynb) uses SciPy to relate the penalty parameter to coercivity, conditioning, and the computed solution.
+
 The examples accompany the [lecture notes](../script/README.md). Related tasks are listed under [Exercises](../exercises/README.md).
 
 [Course overview](../index.ipynb)
